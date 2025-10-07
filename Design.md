@@ -11,7 +11,7 @@ This section will be covering user stories(the problems that users of our websit
 ## Next Steps
 - [ ] Make sure features offered by website fit criteria (Eric, 10/14/2025)
 
-# <Architecture>
+# Architecture
 ## Context
 This document covers the design and architecture of the project.
 ## Content
