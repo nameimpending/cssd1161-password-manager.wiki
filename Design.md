@@ -49,8 +49,6 @@ This file contains the data that the password manager needs to operate
 - [ ] <Action 1> (owner, due date)
 - [ ] <Action 2> (owner, due date)
 
-<<<----====+====---->>>
->>>>>>> 7020c1e25b3fe9845dc8b9ab39b0b1d3dd2efe1b
 # Risks & Constraints
 ## Context
 This section will be covering the risks and constraints of users who will be using our website. Risks coiuld include problems/pains that a user might face which would lead them to wanting to use our website. This section will also contain some risks that users may face when using our website.
