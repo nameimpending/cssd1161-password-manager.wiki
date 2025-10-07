@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Design]]
 - [User Stories & Acceptance](./Design#user-stories--acceptance)
-- [Architecture](./Design#architecture--components)
+- [Architecture](./Design#architecture)
 - [Data & Content](./Design#data--content)
 - [Risks & Constraints](./Design#risks--constraints)
 - [[Proposal]] (Placeholder)
