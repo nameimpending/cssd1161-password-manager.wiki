@@ -1,4 +1,3 @@
-# Design
 
 # User Stories & Acceptance
 ## Context
