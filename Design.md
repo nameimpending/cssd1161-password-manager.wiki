@@ -64,3 +64,6 @@ This section will be covering the risks and constraints of users who will be usi
 ## Next Steps
 - [ ] Consider how we can modify the website to attend to these constraints (Eric, 10/14/2025)
 - [ ] Consider creating a better security system (Eric, 10/14/2025) 
+
+# Proposal
+https://yuoffice-my.sharepoint.com/:w:/g/personal/tyr_yorku_ca/ETJQ1yhsveVBuenl9TBHWuMBwz16L3PxjmUtUxx5icsJrA?e=8SaCxl
