@@ -4,4 +4,4 @@
 - [Architecture](./Design#architecture)
 - [Data & Content](./Design#data--content)
 - [Risks & Constraints](./Design#risks--constraints)
-- [[Proposal]] (Placeholder)
+- [[Proposal]](./Design#proposal) 
